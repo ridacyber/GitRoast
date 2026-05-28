@@ -27,27 +27,22 @@ An AI-powered GitHub profile roaster with a cyber aesthetic. Enter any GitHub us
 
 ### Setup
 
-1. Clone the repository and install dependencies:
+1. Install dependencies:
 ```bash
 npm install
 ```
 
-2. Create a `.env.local` file in the root directory:
-```bash
-cp .env.example .env.local
-```
-
-3. Add your Groq API key to `.env.local`:
+2. Create a `.env.local` file in the root directory and add your Groq API key:
 ```
 GROQ_API_KEY=your_actual_api_key_here
 ```
 
-4. Run the development server:
+3. Run the development server:
 ```bash
 npm run dev
 ```
 
-5. Open [http://localhost:3000](http://localhost:3000) in your browser
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
 ## How It Works
 
@@ -60,11 +55,12 @@ npm run dev
 
 Deploy on Vercel:
 
-1. Push your code to GitHub
-2. Import your repository on Vercel
-3. Add `GROQ_API_KEY` as an environment variable in Vercel settings
-4. Deploy
+1. Import your repository on Vercel
+2. Add `GROQ_API_KEY` as an environment variable in Vercel settings
+3. Deploy
 
-## License
+## Security
 
-MIT
+- API keys are stored in environment variables and never committed to the repository
+- `.env.local` is included in `.gitignore` to prevent accidental exposure
+- All API calls are made server-side through Next.js API routes
